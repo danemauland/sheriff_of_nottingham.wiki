@@ -9,7 +9,6 @@ Sheriff of Nottingham, a clone of Robinhood, is a paper trading brokerage that a
 * Certain features are unavailable to users without logging in
 ## 3. Dashboard + Portfolio (2 days)
 * Users can view a summary of their active positions
-* Users can view their historical returns
 * Users can choose to add to or remove from their positions through the dashboard
 ## 4. Asset/Stock Detail (2 days)
 * Users can view a chart showing the asset's return over time
