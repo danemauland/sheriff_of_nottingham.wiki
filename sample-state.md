@@ -1,4 +1,5 @@
-```{
+```
+{
   entities: {
     displayed_assets: {
       1: {
