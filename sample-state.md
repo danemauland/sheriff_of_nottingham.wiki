@@ -1,4 +1,4 @@
-```{```
+```{
   entities: {
     displayed_assets: {
       1: {
@@ -54,4 +54,4 @@
     tradeForm: ["Trade quantity cannot be 0"],
   },
   session: { currentUserId: 20 }
-```}```
+}```
