@@ -16,6 +16,7 @@ Sheriff of Nottingham, a clone of Robinhood, is a paper trading brokerage that a
 * Users can create an order to buy or sell that asset
 ## 5. Watchlist (1 day)
 * Users can add an asset to a watchlist
+* Users can remove an asset from a watchlist
 * The watchlist displays that assets performance for that day
 ## 6. Asset/Stock Search (1 day)
 * Users can search for an asset by ticker or company name
