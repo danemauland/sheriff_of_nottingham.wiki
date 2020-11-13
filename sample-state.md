@@ -54,5 +54,7 @@
     login: ["Incorrect username or password"],
     tradeForm: ["Trade quantity cannot be 0"],
   },
-  session: { currentUserId: 20 }
+  session: { 
+    currentUserId: 20
+    currentUsername: jordanBelfort }
 }
