@@ -7,7 +7,7 @@
         current_price: 11258,
         num_shares: 100,
         graph_url: "example.com",
-        percent_day_change: 11.97,
+        basis_point_day_change: 11.97,
         about: null,
       },
       LNG: {
@@ -15,7 +15,7 @@
         current_price: 110258,
         num_shares: null,
         graph_url: "example.com",
-        percent_day_change: -1.40,
+        basis_point_day_change: -1.40,
         about: null,
       },
       FB: {
@@ -23,7 +23,7 @@
         current_price: 1258,
         num_shares: -105,
         graph_url: "example.com",
-        percent_day_change: 3.80,
+        basis_point_day_change: 3.80,
         about: null,
       },
       AAPL: {
