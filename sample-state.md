@@ -2,59 +2,53 @@
 {
   entities: {
     displayed_assets: {
-      1: {
-        id: 1,
+      GOOG: {
         ticker: "GOOG",
         current_price: 11258,
         num_shares: 100,
-        graph_url: example.com,
+        graph_url: "example.com",
         percent_day_change: 11.97,
         about: null,
       },
-      2: {
-        id: 2,
+      LNG: {
         ticker: "LNG",
         current_price: 110258,
         num_shares: null,
-        graph_url: example.com,
+        graph_url: "example.com",
         percent_day_change: -1.40,
         about: null,
       },
-      3: {
-        id: 3,
+      FB: {
         ticker: "FB",
         current_price: 1258,
         num_shares: -105,
-        graph_url: example.com,
+        graph_url: "example.com",
         percent_day_change: 3.80,
         about: null,
       },
-      4: {
-        id: 4,
+      AAPL: {
         ticker: "AAPL",
         current_price: 125658,
         num_shares: null,
-        graph_url: example.com,
-        percent_day_change: 0.80,
+        graph_url: "example.com",
+        basis_point_day_change: 80,
         about: "Apple is a technology company.",
       },
-    },
-    dashboard: {
-      cash_bal: 25000,
-      asset_position: [1, 3],
-      asset_watchlist: [2]
-      }
     },
   },
   ui: {
     loading: true/false,
-    modal: true/false
+    modal: true/false,
   },
   errors: {
     login: ["Incorrect username or password"],
     tradeForm: ["Trade quantity cannot be 0"],
   },
   session: { 
-    currentUserId: 20
-    currentUsername: jordanBelfort }
+    currentUserId: 20,
+    currentUsername: "jordanBelfort",
+    cash_bal: 25000,
+    asset_position: ["GOOG", "FB"],
+    asset_watchlist: ["LNG"],
+  }
 }
