@@ -44,8 +44,7 @@
     session: ["Incorrect username or password"],
     tradeForm: ["Trade quantity cannot be 0"],
   },
-  session: { 
-    userId: 20,
+  session: {
     username: "jordanBelfort",
     cash_bal: 25000,
     asset_position: ["GOOG", "FB"],
