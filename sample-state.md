@@ -45,8 +45,8 @@
     tradeForm: ["Trade quantity cannot be 0"],
   },
   session: { 
-    currentUserId: 20,
-    currentUsername: "jordanBelfort",
+    userId: 20,
+    username: "jordanBelfort",
     cash_bal: 25000,
     asset_position: ["GOOG", "FB"],
     asset_watchlist: ["LNG"],
