@@ -41,7 +41,7 @@
     modal: true/false,
   },
   errors: {
-    login: ["Incorrect username or password"],
+    session: ["Incorrect username or password"],
     tradeForm: ["Trade quantity cannot be 0"],
   },
   session: { 
