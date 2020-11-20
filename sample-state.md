@@ -1,54 +1,54 @@
 ```
 {
   entities: {
-    displayed_assets: {
+    displayedAssets: {
       GOOG: {
         ticker: "GOOG",
-        current_price: 11258,
-        num_shares: 100,
+        currentPrice: 11258,
+        numShares: 100,
         graph_url: "example.com",
-        basis_point_day_change: 11.97,
+        basisPointDayChange: 11.97,
         about: null,
       },
       LNG: {
         ticker: "LNG",
-        current_price: 110258,
-        num_shares: null,
-        graph_url: "example.com",
-        basis_point_day_change: -1.40,
+        currentPrice: 110258,
+        numShares: null,
+        graphURL: "example.com",
+        basisPointDayChange: -1.40,
         about: null,
       },
       FB: {
         ticker: "FB",
-        current_price: 1258,
-        num_shares: -105,
-        graph_url: "example.com",
-        basis_point_day_change: 3.80,
+        currentPrice: 1258,
+        numShares: -105,
+        graphURL: "example.com",
+        basisPointDayChange: 3.80,
         about: null,
       },
       AAPL: {
         ticker: "AAPL",
-        current_price: 125658,
-        num_shares: null,
-        graph_url: "example.com",
-        basis_point_day_change: 80,
+        currentPrice: 125658,
+        numShares: null,
+        graphURL: "example.com",
+        basisPointDayChange: 80,
         about: "Apple is a technology company.",
       },
     },
     trades: [
       { 
         id: 3,
-        num_shares: 100,
-        trade_price: 5000,
+        numShares: 100,
+        tradePrice: 5000,
         ticker: "GOOG",
-        created_at: 2020-11-20T17:54:20,
+        createdAt: 2020-11-20T17:54:20,
       },
     ],
-    cash_transactions: [
+    cashTransactions: [
       {
         id: 2,
         amount: 5000000,
-        created_at: 2020-11-20T15:54:20,
+        createdAt: 2020-11-20T15:54:20,
       },
     ],
   },
