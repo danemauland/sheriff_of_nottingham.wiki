@@ -61,8 +61,5 @@
   },
   session: {
     username: "jordanBelfort",
-    cash_bal: 25000,
-    asset_position: ["GOOG", "FB"],
-    asset_watchlist: ["LNG"],
   }
 }
