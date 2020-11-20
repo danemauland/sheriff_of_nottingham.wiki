@@ -6,7 +6,7 @@
         ticker: "GOOG",
         currentPrice: 11258,
         numShares: 100,
-        graph_url: "example.com",
+        graphURL: "example.com",
         basisPointDayChange: 1197,
         about: null,
       },
