@@ -35,6 +35,21 @@
         about: "Apple is a technology company.",
       },
     },
+    trades: {
+      3: { 
+        id: 3,
+        num_shares: 100,
+        trade_price: 5000,
+        ticker: "GOOG",
+        created_at: 2020-11-20T17:54:20,
+      }
+    },
+    cash_transactions: {
+      2: {
+        amount: 5000000,
+        created_at: 2020-11-20T15:54:20,
+      } 
+    },
   },
   ui: {
     loading: true/false,
