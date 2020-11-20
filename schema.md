@@ -38,8 +38,9 @@
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
 | user_id    | integer   | not null, foreign_key |
-| amount      | string    | not null              |
+| amount      | integer    | not null              |
 | created_at  | datetime  | not null              |
 | updated_at  | datetime  | not null              |
 * index on :user_id
+* amount is stored as cents
 * this table stores only cash deposits and withdrawals, NOT cash used for a trade
