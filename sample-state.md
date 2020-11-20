@@ -7,7 +7,7 @@
         currentPrice: 11258,
         numShares: 100,
         graph_url: "example.com",
-        basisPointDayChange: 11.97,
+        basisPointDayChange: 1197,
         about: null,
       },
       LNG: {
@@ -15,7 +15,7 @@
         currentPrice: 110258,
         numShares: null,
         graphURL: "example.com",
-        basisPointDayChange: -1.40,
+        basisPointDayChange: -140,
         about: null,
       },
       FB: {
@@ -23,7 +23,7 @@
         currentPrice: 1258,
         numShares: -105,
         graphURL: "example.com",
-        basisPointDayChange: 3.80,
+        basisPointDayChange: 380,
         about: null,
       },
       AAPL: {
