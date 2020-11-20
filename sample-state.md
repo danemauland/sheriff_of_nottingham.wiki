@@ -46,6 +46,7 @@
     ],
     cash_transactions: [
       {
+        id: 2,
         amount: 5000000,
         created_at: 2020-11-20T15:54:20,
       },
