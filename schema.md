@@ -18,13 +18,13 @@
 |-------------|-----------|--------------------------------|
 | id          | integer   | not null, primary key          |
 | trader_id   | integer   | not null, foreign_key          |
-| direction   | string    | not null, only "buy" or "sell" |
 | num_shares  | integer   | not null                       |
 | position_open_price | integer     | not null                       |
 | ticker      | string    | not null                       |
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
 * position_open_price is stored as hundredths of a cent
+* negative num_shares represents a trade where shares were sold
 ## watchlist
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
