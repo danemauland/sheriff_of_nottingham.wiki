@@ -22,7 +22,7 @@
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
 * index on trader_id
-* trade_price is stored as hundredths of a cent
+* trade_price is stored as cents
 * negative num_shares represents a trade where shares were sold
 ## watchlist
 | column name | data type | details               |
