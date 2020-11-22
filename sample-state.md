@@ -9,39 +9,44 @@
         graphURL: "example.com",
         basisPointDayChange: 1197,
         about: undefined,
-        candles: {
-          oneDayCandle: {
-            prices: [array containing current day prices],
-            times:  [array containing the corresponding prices' time],
-          },
-          oneWeekCandle: {
-            prices: [array containing prices from the last week],
-            times:  [array containing the corresponding prices' time],
-          },
-          oneYearCandle: {
-            prices: [array containing prices from the last year],
-            times:  [array containing the corresponding prices' time],
-          },
+        times: {
+          oneDay: [an array containing the unix timevalues corresponding to the oneDay prices and values],
+          oneWeek: [an array containing the unix timevalues corresponding to the oneWeek prices and values],
+          oneYear: [an array containing the unix timevalues corresponding to the oneYear prices and values],
+        },
+        prices: {
+          oneDay: [array containing current day prices],
+          oneWeek: [array containing prices from the last seven days],
+          oneYear: [array containing prices from the last year],
+        },
+        valueHistory {
+          oneDay: [array containing current day values, calculated from the prices and numShares],
+          oneWeek: [array containing the previous week's values, calculated from the prices and numShares],
+          oneYear: [array containing current day values, calculated from the prices and numShares],
         },
         ownershipHistory: {
           times: [array of times when the number of shares owned changes],
           numShares: [array of the new number of shares owned with the index matching that of the time of the change],
-        },  
+        },
       },
       LNG: {
         ticker: "LNG",
         currentPrice: 110258,
         numShares: undefined,
         graphURL: "example.com",
-        oneDayCandle: [array containing current day prices],
         basisPointDayChange: -140,
         about: undefined,
-        candles: {
-          oneDayCandle: {
-            prices: [array containing current day prices],
-            times:  [array containing the corresponding prices' time],
-          },
+        times: {
+          oneDay: [an array containing the unix timevalues corresponding to the oneDay prices and values],
+          oneWeek: undefined,
+          oneYear: undefined,
         },
+        prices: {
+          oneDay: [array containing current day prices],
+          oneWeek: undefined,
+          oneYear: undefined,
+        },
+        valueHistory: undefined,
         ownershipHistory: undefined,  
       },
       FB: {
@@ -49,22 +54,22 @@
         currentPrice: 1258,
         numShares: -105,
         graphURL: "example.com",
-        oneDayCandle: [array containing current day prices],
         basisPointDayChange: 380,
         about: undefined,
-        candles: {
-          oneDayCandle: {
-            prices: [array containing current day prices],
-            times:  [array containing the corresponding prices' time],
-          },
-          oneWeekCandle: {
-            prices: [array containing prices from the last week],
-            times:  [array containing the corresponding prices' time],
-          },
-          oneYearCandle: {
-            prices: [array containing prices from the last year],
-            times:  [array containing the corresponding prices' time],
-          },
+        times: {
+          oneDay: [an array containing the unix timevalues corresponding to the oneDay prices and values],
+          oneWeek: [an array containing the unix timevalues corresponding to the oneWeek prices and values],
+          oneYear: [an array containing the unix timevalues corresponding to the oneYear prices and values],
+        },
+        prices: {
+          oneDay: [array containing current day prices],
+          oneWeek: [array containing prices from the last seven days],
+          oneYear: [array containing prices from the last year],
+        },
+        valueHistory {
+          oneDay: [array containing current day values, calculated from the prices and numShares],
+          oneWeek: [array containing the previous week's values, calculated from the prices and numShares],
+          oneYear: [array containing current day values, calculated from the prices and numShares],
         },
         ownershipHistory: {
           times: [array of times when the number of shares owned changes],
@@ -78,19 +83,20 @@
         graphURL: "example.com",
         basisPointDayChange: 80,
         about: "Apple is a technology company.",
-        candles: {
-          oneDayCandle: {
-            prices: [array containing current day prices],
-            times:  [array containing the corresponding prices' time],
-          },
-          oneWeekCandle: {
-            prices: [array containing prices from the last week],
-            times:  [array containing the corresponding prices' time],
-          },
-          oneYearCandle: {
-            prices: [array containing prices from the last year],
-            times:  [array containing the corresponding prices' time],
-          },
+        times: {
+          oneDay: undefined,
+          oneWeek: [an array containing the unix timevalues corresponding to the oneWeek prices and values],
+          oneYear: undefined,
+        },
+        prices: {
+          oneDay: [array containing current day prices],
+          oneWeek: [array containing prices from the last seven days],
+          oneYear: undefined,
+        },
+        valueHistory {
+          oneDay: undefined,
+          oneWeek: [array containing the previous week's values, calculated from the prices and numShares],
+          oneYear: undefined,
         },
         ownershipHistory: {
           times: [array of times when the number of shares owned changes],
