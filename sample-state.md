@@ -110,14 +110,14 @@
         numShares: 100,
         tradePrice: 5000,
         ticker: "GOOG",
-        createdAt: 2020-11-20T17:54:20,
+        createdAt: 21606005112067.761,
       },
     ],
     cashTransactions: [
       {
         id: 2,
         amount: 5000000,
-        createdAt: 2020-11-20T15:54:20,
+        createdAt: 1606005112070.509,
       },
     ],
     summary: {
