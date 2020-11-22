@@ -5,7 +5,6 @@
       GOOG: {
         ticker: "GOOG",
         currentPrice: 11258,
-        numShares: 100,
         graphURL: "example.com",
         basisPointDayChange: 1197,
         about: undefined,
@@ -32,7 +31,6 @@
       LNG: {
         ticker: "LNG",
         currentPrice: 110258,
-        numShares: undefined,
         graphURL: "example.com",
         basisPointDayChange: -140,
         about: undefined,
@@ -52,7 +50,6 @@
       FB: {
         ticker: "FB",
         currentPrice: 1258,
-        numShares: -105,
         graphURL: "example.com",
         basisPointDayChange: 380,
         about: undefined,
@@ -79,7 +76,6 @@
       AAPL: {
         ticker: "AAPL",
         currentPrice: 125658,
-        numShares: undefined,
         graphURL: "example.com",
         basisPointDayChange: 80,
         about: "Apple is a technology company.",
