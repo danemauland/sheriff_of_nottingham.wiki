@@ -7,18 +7,42 @@
         currentPrice: 11258,
         numShares: 100,
         graphURL: "example.com",
-        oneDayCandle: [array containing current day prices],
         basisPointDayChange: 1197,
-        about: null,
+        about: undefined,
+        candles: {
+          oneDayCandle: {
+            prices: [array containing current day prices],
+            times:  [array containing the corresponding prices' time],
+          },
+          oneWeekCandle: {
+            prices: [array containing prices from the last week],
+            times:  [array containing the corresponding prices' time],
+          },
+          oneYearCandle: {
+            prices: [array containing prices from the last year],
+            times:  [array containing the corresponding prices' time],
+          },
+        },
+        ownershipHistory: {
+          times: [array of times when the number of shares owned changes],
+          numShares: [array of the new number of shares owned with the index matching that of the time of the change],
+        },  
       },
       LNG: {
         ticker: "LNG",
         currentPrice: 110258,
-        numShares: null,
+        numShares: undefined,
         graphURL: "example.com",
         oneDayCandle: [array containing current day prices],
         basisPointDayChange: -140,
-        about: null,
+        about: undefined,
+        candles: {
+          oneDayCandle: {
+            prices: [array containing current day prices],
+            times:  [array containing the corresponding prices' time],
+          },
+        },
+        ownershipHistory: undefined,  
       },
       FB: {
         ticker: "FB",
@@ -27,16 +51,51 @@
         graphURL: "example.com",
         oneDayCandle: [array containing current day prices],
         basisPointDayChange: 380,
-        about: null,
+        about: undefined,
+        candles: {
+          oneDayCandle: {
+            prices: [array containing current day prices],
+            times:  [array containing the corresponding prices' time],
+          },
+          oneWeekCandle: {
+            prices: [array containing prices from the last week],
+            times:  [array containing the corresponding prices' time],
+          },
+          oneYearCandle: {
+            prices: [array containing prices from the last year],
+            times:  [array containing the corresponding prices' time],
+          },
+        },
+        ownershipHistory: {
+          times: [array of times when the number of shares owned changes],
+          numShares: [array of the new number of shares owned with the index matching that of the time of the change],
+        },
       },
       AAPL: {
         ticker: "AAPL",
         currentPrice: 125658,
-        numShares: null,
+        numShares: undefined,
         graphURL: "example.com",
-        oneDayCandle: [array containing current day prices],
         basisPointDayChange: 80,
         about: "Apple is a technology company.",
+        candles: {
+          oneDayCandle: {
+            prices: [array containing current day prices],
+            times:  [array containing the corresponding prices' time],
+          },
+          oneWeekCandle: {
+            prices: [array containing prices from the last week],
+            times:  [array containing the corresponding prices' time],
+          },
+          oneYearCandle: {
+            prices: [array containing prices from the last year],
+            times:  [array containing the corresponding prices' time],
+          },
+        },
+        ownershipHistory: {
+          times: [array of times when the number of shares owned changes],
+          numShares: [array of the new number of shares owned with the index matching that of the time of the change],
+        },  
       },
     },
     trades: [
@@ -55,6 +114,12 @@
         createdAt: 2020-11-20T15:54:20,
       },
     ],
+    summary: {
+      cashHistory: {
+        times: [array of times when the cash balance changed, either from cash transactions or trades],
+        balances: [array of the new cash balances with the index matching that of the time of the change], 
+      },
+    },
   },
   ui: {
     loading: true/false,
