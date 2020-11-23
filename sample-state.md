@@ -2,7 +2,6 @@
 {
   entities: {
     displayedAssets: {
-      MATERIAL_CHANGE: {Boolean indicating if the previous state change changed anything that would necessitate an update of the summary information},
       GOOG: {
         ticker: "GOOG",
         currentPrice: 11258,
@@ -28,6 +27,7 @@
           times: [array of times when the number of shares owned changes],
           numShares: [array of the new number of shares owned with the index matching that of the time of the change],
         },
+        MATERIAL_CHANGE: {Boolean indicating if the previous state change changed anything that would necessitate an update of the summary information},
       },
       LNG: {
         ticker: "LNG",
@@ -47,6 +47,7 @@
         },
         valueHistory: undefined,
         ownershipHistory: undefined,  
+        MATERIAL_CHANGE: {Boolean indicating if the previous state change changed anything that would necessitate an update of the summary information},
       },
       FB: {
         ticker: "FB",
@@ -73,6 +74,7 @@
           times: [array of times when the number of shares owned changes],
           numShares: [array of the new number of shares owned with the index matching that of the time of the change],
         },
+        MATERIAL_CHANGE: {Boolean indicating if the previous state change changed anything that would necessitate an update of the summary information},
       },
       AAPL: {
         ticker: "AAPL",
@@ -98,7 +100,8 @@
         ownershipHistory: {
           times: [array of times when the number of shares owned changes],
           numShares: [array of the new number of shares owned with the index matching that of the time of the change],
-        },  
+        },
+        MATERIAL_CHANGE: {Boolean indicating if the previous state change changed anything that would necessitate an update of the summary information},
       },
     },
     trades: [
