@@ -2,6 +2,7 @@
 {
   entities: {
     displayedAssets: {
+      MATERIAL_CHANGE: {Boolean indicating if the previous state change changed anything that would necessitate an update of the summary information},
       GOOG: {
         ticker: "GOOG",
         currentPrice: 11258,
