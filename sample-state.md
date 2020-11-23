@@ -121,6 +121,16 @@
         times: [array of times when the cash balance changed, either from cash transactions or trades],
         balances: [array of the new cash balances with the index matching that of the time of the change], 
       },
+      times: {
+          oneDay: [an array containing the unix timevalues corresponding to the oneDay values],
+          oneWeek: [an array containing the unix timevalues corresponding to the oneWeek values],
+          oneYear: [an array containing the unix timevalues corresponding to the oneYear values],
+        },
+        valueHistory {
+          oneDay: [array containing total current day values, calculated as the sum of each position's values],
+          oneWeek: [array containing the previous week's values, calculated as the sum of each position's values],
+          oneYear: [array containing current day values, calculated as the sum of each position's values],
+        },
     },
   },
   ui: {
