@@ -148,6 +148,7 @@
   errors: {
     session: ["Incorrect username or password"],
     tradeForm: ["Trade quantity cannot be 0"],
+    cashTransaction: ["Amount must be a number"]
   },
   session: {
     username: "jordanBelfort",
