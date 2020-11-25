@@ -19,11 +19,13 @@
 | num_shares  | integer   | not null                       |
 | trade_price | integer     | not null                       |
 | ticker      | string    | not null                       |
+| timestamp      | integer    | not null                       |
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
 * index on trader_id
-* trade_price is stored as cents
 * negative num_shares represents a trade where shares were sold
+* trade_price is stored as cents
+* timestamp stored in milliseconds since epoch
 ## watchlist
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
@@ -39,8 +41,10 @@
 | id          | integer   | not null, primary key |
 | user_id    | integer   | not null, foreign_key |
 | amount      | integer    | not null              |
+| timestamp      | integer    | not null                       |
 | created_at  | datetime  | not null              |
 | updated_at  | datetime  | not null              |
 * index on :user_id
 * amount is stored as cents
+* timestamp stored in milliseconds since epoch
 * this table stores only cash deposits and withdrawals, NOT cash used for a trade
