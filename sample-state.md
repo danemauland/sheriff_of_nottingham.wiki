@@ -141,6 +141,7 @@
   },
   ui: {
     loading: true/false,
+    valueIncreased: true/false,
     modal: true/false,
   },
   errors: {
