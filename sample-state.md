@@ -144,7 +144,10 @@
     valueIncreased: true/false,
     modal: true/false,
     selectedChart: "1D",
-    update: true/false,
+    updatesNeeded: {
+      cashHistory: true/false,
+      valueHistory: true/false,
+    },
   },
   errors: {
     session: ["Incorrect username or password"],
