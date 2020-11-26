@@ -144,6 +144,7 @@
     valueIncreased: true/false,
     modal: true/false,
     selectedChart: "1D",
+    update: true/false,
   },
   errors: {
     session: ["Incorrect username or password"],
