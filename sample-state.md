@@ -143,6 +143,7 @@
     updatesNeeded: {
       cashHistory: true/false,
       valueHistory: true/false,
+      chart: true/false,
     },
   },
   errors: {
