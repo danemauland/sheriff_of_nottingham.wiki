@@ -133,6 +133,7 @@
   },
   ui: {
     loading: true/false,
+    apiDebounceStartTime: null/datetime object,
     valueIncreased: true/false,
     modal: true/false,
     selectedChart: "1D",
