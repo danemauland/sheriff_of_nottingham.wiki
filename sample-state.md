@@ -5,9 +5,10 @@
       GOOG: {
         ticker: "GOOG",
         currentPrice: 11258,
-        graphURL: "example.com",
-        basisPointDayChange: 1197,
-        about: undefined,
+        companyOverview: {
+          Name: "Alphabet Inc",
+          Description: "Description: "Alphabet Inc. provides online advertising services in the United States, Europe..."
+        },
         times: {
           oneDay: [an array containing the unix timevalues corresponding to the oneDay prices and values],
           oneWeek: [an array containing the unix timevalues corresponding to the oneWeek prices and values],
@@ -31,9 +32,7 @@
       LNG: {
         ticker: "LNG",
         currentPrice: 110258,
-        graphURL: "example.com",
-        basisPointDayChange: -140,
-        about: undefined,
+        companyOverview: {},
         times: {
           oneDay: [an array containing the unix timevalues corresponding to the oneDay prices and values],
           oneWeek: undefined,
@@ -50,9 +49,7 @@
       FB: {
         ticker: "FB",
         currentPrice: 1258,
-        graphURL: "example.com",
-        basisPointDayChange: 380,
-        about: undefined,
+        companyOverview: {},
         times: {
           oneDay: [an array containing the unix timevalues corresponding to the oneDay prices and values],
           oneWeek: [an array containing the unix timevalues corresponding to the oneWeek prices and values],
@@ -76,9 +73,7 @@
       AAPL: {
         ticker: "AAPL",
         currentPrice: 125658,
-        graphURL: "example.com",
-        basisPointDayChange: 80,
-        about: "Apple is a technology company.",
+        companyOverview: {},
         times: {
           oneDay: undefined,
           oneWeek: [an array containing the unix timevalues corresponding to the oneWeek prices and values],
