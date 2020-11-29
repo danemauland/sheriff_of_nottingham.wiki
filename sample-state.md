@@ -9,6 +9,7 @@
           Name: "Alphabet Inc",
           Description: "Description: "Alphabet Inc. provides online advertising services in the United States, Europe..."
         },
+        tickerData: {similar to companyOverview but with slightly different info from another API Provider},
         times: {
           oneDay: [an array containing the unix timevalues corresponding to the oneDay prices and values],
           oneWeek: [an array containing the unix timevalues corresponding to the oneWeek prices and values],
@@ -33,6 +34,7 @@
         ticker: "LNG",
         currentPrice: 110258,
         companyOverview: {},
+        tickerData: {similar to companyOverview but with slightly different info from another API Provider},
         times: {
           oneDay: [an array containing the unix timevalues corresponding to the oneDay prices and values],
           oneWeek: undefined,
@@ -50,6 +52,7 @@
         ticker: "FB",
         currentPrice: 1258,
         companyOverview: {},
+        tickerData: {similar to companyOverview but with slightly different info from another API Provider},
         times: {
           oneDay: [an array containing the unix timevalues corresponding to the oneDay prices and values],
           oneWeek: [an array containing the unix timevalues corresponding to the oneWeek prices and values],
@@ -74,6 +77,7 @@
         ticker: "AAPL",
         currentPrice: 125658,
         companyOverview: {},
+        tickerData: {similar to companyOverview but with slightly different info from another API Provider},
         times: {
           oneDay: undefined,
           oneWeek: [an array containing the unix timevalues corresponding to the oneWeek prices and values],
