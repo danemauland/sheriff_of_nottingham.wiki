@@ -99,7 +99,6 @@
         },
       },
     },
-    allTickers: [["A","Agilent Technologies"],["AA","Alcoa "],["AAA","Listed Funds "],["AAAU","Perth Mint Physical Gold ETF"],...]
     trades: [
       { 
         id: 3,
