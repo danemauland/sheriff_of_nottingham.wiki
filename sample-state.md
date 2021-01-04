@@ -37,6 +37,17 @@
           GOOG: [an array containing the unix timevalues corresponding to the oneYear prices and valuations],
         },
       },
+      valuations: {
+        oneDay: {
+          GOOG: [array containing current day valuations, calculated from the prices and numShares],
+        },
+        oneWeek: {
+          GOOG: [array containing the last week's valuations, calculated from the prices and numShares],
+        },
+        oneYear: {
+          GOOG: [array containing the last year's valuations, calculated from the prices and numShares],
+        },
+      },
       historicPrices: {
         oneDayHigh: {
           GOOG: 10285,
