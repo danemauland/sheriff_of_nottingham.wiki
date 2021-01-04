@@ -3,7 +3,7 @@
   entities: {
     assetInformation {
       tickers: {"GOOG", "FB", "AAPL"}, //set
-      onwershipHistories: {
+      ownershipHistories: {
         times: {
           GOOG: [array of times when the number of shares owned changes],
           FB: [array of times when the number of shares owned changes],
