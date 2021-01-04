@@ -4,18 +4,16 @@
     assetInformation {
       tickers: {"GOOG", "FB", "AAPL"}, //set
       onwershipHistories: {
-        GOOG: [
-          [array of times when the number of shares owned changes],
-          [array of the new number of shares owned with the index matching that of the time of the change]
-        ],
-        FB: [
-          [array of times when the number of shares owned changes],
-          [array of the new number of shares owned with the index matching that of the time of the change]
-        ],
-        AAPL: [
-          [array of times when the number of shares owned changes],
-          [array of the new number of shares owned with the index matching that of the time of the change]
-        ],
+        times: {
+          GOOG: [array of times when the number of shares owned changes],
+          FB: [array of times when the number of shares owned changes],
+          AAPL: [array of times when the number of shares owned changes],
+        },
+        numShares: {
+          GOOG: [array of the new number of shares owned with the index matching that of the time of the change],
+          FB: [array of the new number of shares owned with the index matching that of the time of the change],
+          AAPL: [array of the new number of shares owned with the index matching that of the time of the change],
+        },
       },
     },
     portfolioHistory: {
