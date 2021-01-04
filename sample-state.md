@@ -132,22 +132,6 @@
         },
       },
     },
-    trades: [
-      { 
-        id: 3,
-        numShares: 100,
-        tradePrice: 5000,
-        ticker: "GOOG",
-        timestamp: 21606005112067.761,
-      },
-    ],
-    cashTransactions: [
-      {
-        id: 2,
-        amount: 5000000,
-        timestamp: 1606005112070.509,
-      },
-    ],
     summary: {
       cashHistory: {
         times: [array of times when the cash balance changed, either from cash transactions or trades],
