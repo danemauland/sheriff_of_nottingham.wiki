@@ -1,6 +1,23 @@
 ```
 {
   entities: {
+    assetInformation {
+        tickers: {"GOOG", "FB", "AAPL"}, //set
+        onwershipHistories: {
+            GOOG: [
+                [array of times when the number of shares owned changes],
+                [array of the new number of shares owned with the index matching that of the time of the change]
+            ],
+            FB: [
+                [array of times when the number of shares owned changes],
+                [array of the new number of shares owned with the index matching that of the time of the change]
+            ],
+            AAPL: [
+                [array of times when the number of shares owned changes],
+                [array of the new number of shares owned with the index matching that of the time of the change]
+            ],
+        },
+    },
     displayedAssets: {
       GOOG: {
         ticker: "GOOG",
