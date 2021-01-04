@@ -2,21 +2,37 @@
 {
   entities: {
     assetInformation {
-        tickers: {"GOOG", "FB", "AAPL"}, //set
-        onwershipHistories: {
-            GOOG: [
-                [array of times when the number of shares owned changes],
-                [array of the new number of shares owned with the index matching that of the time of the change]
-            ],
-            FB: [
-                [array of times when the number of shares owned changes],
-                [array of the new number of shares owned with the index matching that of the time of the change]
-            ],
-            AAPL: [
-                [array of times when the number of shares owned changes],
-                [array of the new number of shares owned with the index matching that of the time of the change]
-            ],
+      tickers: {"GOOG", "FB", "AAPL"}, //set
+      onwershipHistories: {
+        GOOG: [
+          [array of times when the number of shares owned changes],
+          [array of the new number of shares owned with the index matching that of the time of the change]
+        ],
+        FB: [
+          [array of times when the number of shares owned changes],
+          [array of the new number of shares owned with the index matching that of the time of the change]
+        ],
+        AAPL: [
+          [array of times when the number of shares owned changes],
+          [array of the new number of shares owned with the index matching that of the time of the change]
+        ],
+      },
+    },
+    portfolioHistory: {
+      cashHistory: [
+        [array of times (milliseconds since epoch) when the cash balance changed],
+        [array of cash corresponding to the times when the cash balance changed],
+      ],
+      cashTransactions: [{id: 1, amount: 10000, createdAt: 1604188800000}...],
+      trades: [
+        { 
+          id: 3,
+          numShares: 100,
+          tradePrice: 5000,
+          ticker: "GOOG",
+          timestamp: 21606005112067.761,
         },
+      ],
     },
     displayedAssets: {
       GOOG: {
