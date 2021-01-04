@@ -17,10 +17,10 @@
       },
     },
     portfolioHistory: {
-      cashHistory: [
-        [array of times (milliseconds since epoch) when the cash balance changed],
-        [array of cash corresponding to the times when the cash balance changed],
-      ],
+      cashHistory: {
+        times: [array of times (milliseconds since epoch) when the cash balance changed],
+        balances: [array of cash corresponding to the times when the cash balance changed],
+      },
       cashTransactions: [{id: 1, amount: 10000, createdAt: 1604188800000}...],
       trades: [
         { 
