@@ -15,6 +15,34 @@
           AAPL: [array of the new number of shares owned with the index matching that of the time of the change],
         },
       },
+      candlePrices: {
+        oneDay: {
+          GOOG: [array containing current day prices],
+        },
+        oneWeek: {
+          GOOG: [array containing prices from the last seven days],
+        },
+        oneYear: {
+          GOOG: [array containing prices from the last year],
+        },
+      },
+      historicPrices: {
+        oneDayHigh: {
+          GOOG: 10285,
+        },
+        oneDayLow: {
+          GOOG: 10115,
+        },
+        oneDayOpen: {
+          GOOG: 10125,
+        },
+        oneYearHigh: {
+          GOOG: 10813,
+        },
+        oneYearLow: {
+          GOOG: 75146,
+        },
+      },
     },
     portfolioHistory: {
       cashHistory: {
