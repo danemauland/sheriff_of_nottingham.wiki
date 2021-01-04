@@ -26,6 +26,17 @@
           GOOG: [array containing prices from the last year],
         },
       },
+      candleTimes: {
+        oneDay: {
+          GOOG: [an array containing the unix timevalues corresponding to the oneDay prices and valuations],
+        },
+        oneWeek: {
+          GOOG: [an array containing the unix timevalues corresponding to the oneWeek prices and valuations],
+        },
+        oneYear: {
+          GOOG: [an array containing the unix timevalues corresponding to the oneYear prices and valuations],
+        },
+      },
       historicPrices: {
         oneDayHigh: {
           GOOG: 10285,
